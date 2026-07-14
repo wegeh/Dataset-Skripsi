@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "weather_01",
+    "category": "weather_location",
+    "query": "cuaca di Surabaya hari ini",
+    "instruction": "Ambil prakiraan cuaca untuk Surabaya",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Surabaya"
+    }
+  },
+  {
+    "id": "weather_02",
+    "category": "weather_location",
+    "query": "apakah besok hujan di Jakarta?",
+    "instruction": "Ambil prakiraan cuaca untuk Jakarta",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jakarta"
+    }
+  },
+  {
+    "id": "weather_03",
+    "category": "weather_location",
+    "query": "prakiraan cuaca Bandung minggu ini",
+    "instruction": "Ambil prakiraan cuaca untuk Bandung",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bandung"
+    }
+  },
+  {
+    "id": "weather_04",
+    "category": "weather_location",
+    "query": "gimana cuaca di Medan?",
+    "instruction": "Ambil prakiraan cuaca untuk Medan",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Medan"
+    }
+  },
+  {
+    "id": "weather_05",
+    "category": "weather_location",
+    "query": "cuaca Makassar besok pagi",
+    "instruction": "Ambil prakiraan cuaca untuk Makassar",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Makassar"
+    }
+  },
+  {
+    "id": "weather_06",
+    "category": "weather_location",
+    "query": "mau tahu suhu di Yogyakarta hari ini",
+    "instruction": "Ambil prakiraan cuaca untuk Yogyakarta",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Yogyakarta"
+    }
+  },
+  {
+    "id": "weather_07",
+    "category": "weather_location",
+    "query": "apakah Denpasar cerah hari ini?",
+    "instruction": "Ambil prakiraan cuaca untuk Denpasar",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Denpasar"
+    }
+  },
+  {
+    "id": "weather_08",
+    "category": "weather_location",
+    "query": "cuaca di Tebet sekarang",
+    "instruction": "Ambil prakiraan cuaca untuk Tebet",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Tebet"
+    }
+  },
+  {
+    "id": "weather_09",
+    "category": "weather_location",
+    "query": "prakiraan hujan di Manado",
+    "instruction": "Ambil prakiraan cuaca untuk Manado",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Manado"
+    }
+  },
+  {
+    "id": "weather_10",
+    "category": "weather_location",
+    "query": "bagaimana kondisi cuaca Pontianak?",
+    "instruction": "Ambil prakiraan cuaca untuk Pontianak",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Pontianak"
+    }
+  },
+  {
+    "id": "weather_11",
+    "category": "weather_location",
+    "query": "cuaca Kanigoro besok",
+    "instruction": "Ambil prakiraan cuaca untuk Kanigoro",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Kanigoro"
+    }
+  },
+  {
+    "id": "weather_12",
+    "category": "weather_location",
+    "query": "prediksi cuaca di Palembang lusa",
+    "instruction": "Ambil prakiraan cuaca untuk Palembang",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Palembang"
+    }
+  },
+  {
+    "id": "weather_13",
+    "category": "weather_location",
+    "query": "cek cuaca Semarang dong",
+    "instruction": "Ambil prakiraan cuaca untuk Semarang",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Semarang"
+    }
+  },
+  {
+    "id": "weather_14",
+    "category": "weather_location",
+    "query": "angin kencang gak di Kupang?",
+    "instruction": "Ambil prakiraan cuaca untuk Kupang",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Kupang"
+    }
+  },
+  {
+    "id": "weather_15",
+    "category": "weather_location",
+    "query": "cuaca di Jayapura saat ini",
+    "instruction": "Ambil prakiraan cuaca untuk Jayapura",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jayapura"
+    }
+  },
+  {
+    "id": "weather_16",
+    "category": "weather_location",
+    "query": "berapa suhu di Malang sekarang?",
+    "instruction": "Ambil prakiraan cuaca untuk Malang",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Malang"
+    }
+  },
+  {
+    "id": "weather_17",
+    "category": "weather_location",
+    "query": "prediksi cuaca Balikpapan sore ini",
+    "instruction": "Ambil prakiraan cuaca untuk Balikpapan",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Balikpapan"
+    }
+  },
+  {
+    "id": "weather_18",
+    "category": "weather_location",
+    "query": "apakah panas di Banjarmasin?",
+    "instruction": "Ambil prakiraan cuaca untuk Banjarmasin",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Banjarmasin"
+    }
+  },
+  {
+    "id": "weather_19",
+    "category": "weather_location",
+    "query": "cuaca Samarinda besok",
+    "instruction": "Ambil prakiraan cuaca untuk Samarinda",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Samarinda"
+    }
+  },
+  {
+    "id": "weather_20",
+    "category": "weather_location",
+    "query": "kondisi cuaca di Tarakan",
+    "instruction": "Ambil prakiraan cuaca untuk Tarakan",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Tarakan"
+    }
+  },
+  {
+    "id": "weather_21",
+    "category": "weather_location",
+    "query": "info cuaca Palangka Raya",
+    "instruction": "Ambil prakiraan cuaca untuk Palangka Raya",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Palangka Raya"
+    }
+  },
+  {
+    "id": "weather_22",
+    "category": "weather_location",
+    "query": "hujan ga di Mataram hari ini?",
+    "instruction": "Ambil prakiraan cuaca untuk Mataram",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Mataram"
+    }
+  },
+  {
+    "id": "weather_23",
+    "category": "weather_location",
+    "query": "suhu udara di Bima",
+    "instruction": "Ambil prakiraan cuaca untuk Bima",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bima"
+    }
+  },
+  {
+    "id": "weather_24",
+    "category": "weather_location",
+    "query": "gimana cuaca Ambon?",
+    "instruction": "Ambil prakiraan cuaca untuk Ambon",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Ambon"
+    }
+  },
+  {
+    "id": "weather_25",
+    "category": "weather_location",
+    "query": "cuaca Ternate minggu ini",
+    "instruction": "Ambil prakiraan cuaca untuk Ternate",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Ternate"
+    }
+  },
+  {
+    "id": "weather_26",
+    "category": "weather_location",
+    "query": "apakah cerah di Gorontalo?",
+    "instruction": "Ambil prakiraan cuaca untuk Gorontalo",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Gorontalo"
+    }
+  },
+  {
+    "id": "weather_27",
+    "category": "weather_location",
+    "query": "prakiraan cuaca Kendari",
+    "instruction": "Ambil prakiraan cuaca untuk Kendari",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Kendari"
+    }
+  },
+  {
+    "id": "weather_28",
+    "category": "weather_location",
+    "query": "cuaca Palu saat ini",
+    "instruction": "Ambil prakiraan cuaca untuk Palu",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Palu"
+    }
+  },
+  {
+    "id": "weather_29",
+    "category": "weather_location",
+    "query": "cek cuaca Sorong",
+    "instruction": "Ambil prakiraan cuaca untuk Sorong",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Sorong"
+    }
+  },
+  {
+    "id": "weather_30",
+    "category": "weather_location",
+    "query": "cuaca Merauke siang ini",
+    "instruction": "Ambil prakiraan cuaca untuk Merauke",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Merauke"
+    }
+  },
+  {
+    "id": "warning_01",
+    "category": "weather_warnings",
+    "query": "ada peringatan cuaca ekstrem gak sekarang?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_02",
+    "category": "weather_warnings",
+    "query": "peringatan dini cuaca hari ini",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_03",
+    "category": "weather_warnings",
+    "query": "apakah ada warning banjir atau cuaca buruk?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_04",
+    "category": "weather_warnings",
+    "query": "cek peringatan BMKG terbaru",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_05",
+    "category": "weather_warnings",
+    "query": "ada peringatan cuaca bahaya?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_06",
+    "category": "weather_warnings",
+    "query": "apakah ada siaga banjir hari ini?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_07",
+    "category": "weather_warnings",
+    "query": "peringatan gelombang tinggi dari BMKG",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_08",
+    "category": "weather_warnings",
+    "query": "info badai atau puting beliung",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_09",
+    "category": "weather_warnings",
+    "query": "status waspada cuaca ekstrem",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "warning_10",
+    "category": "weather_warnings",
+    "query": "peringatan angin kencang di seluruh wilayah",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {}
+  },
+  {
+    "id": "list_prov_01",
+    "category": "list_provinsi",
+    "query": "daftar provinsi di Indonesia",
+    "instruction": "Tampilkan daftar semua provinsi di Indonesia",
+    "expected_tool": "tool_list_provinsi",
+    "expected_args": {}
+  },
+  {
+    "id": "list_prov_02",
+    "category": "list_provinsi",
+    "query": "provinsi apa saja yang ada di Indonesia?",
+    "instruction": "Tampilkan daftar semua provinsi",
+    "expected_tool": "tool_list_provinsi",
+    "expected_args": {}
+  },
+  {
+    "id": "list_prov_03",
+    "category": "list_provinsi",
+    "query": "sebutkan provinsi di pulau kalimantan",
+    "instruction": "Tampilkan daftar semua provinsi",
+    "expected_tool": "tool_list_provinsi",
+    "expected_args": {}
+  },
+  {
+    "id": "list_prov_04",
+    "category": "list_provinsi",
+    "query": "provinsi di indonesia bagian timur",
+    "instruction": "Tampilkan daftar semua provinsi",
+    "expected_tool": "tool_list_provinsi",
+    "expected_args": {}
+  },
+  {
+    "id": "list_prov_05",
+    "category": "list_provinsi",
+    "query": "daftar provinsi terbaru",
+    "instruction": "Tampilkan daftar semua provinsi",
+    "expected_tool": "tool_list_provinsi",
+    "expected_args": {}
+  },
+  {
+    "id": "list_kab_01",
+    "category": "list_kabkota",
+    "query": "kabupaten apa saja di Jawa Barat?",
+    "instruction": "Tampilkan daftar kabupaten/kota di Jawa Barat",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Jawa Barat"
+    }
+  },
+  {
+    "id": "list_kab_02",
+    "category": "list_kabkota",
+    "query": "sebutkan kabupaten di Jawa Tengah",
+    "instruction": "Tampilkan daftar kabupaten/kota di Jawa Tengah",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Jawa Tengah"
+    }
+  },
+  {
+    "id": "list_kab_03",
+    "category": "list_kabkota",
+    "query": "tampilkan daftar kabupaten kota di Bali",
+    "instruction": "Tampilkan daftar kabupaten/kota di Bali",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Bali"
+    }
+  },
+  {
+    "id": "list_kab_04",
+    "category": "list_kabkota",
+    "query": "kabupaten di Sumatera Utara",
+    "instruction": "Tampilkan daftar kabupaten/kota di Sumatera Utara",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Sumatera Utara"
+    }
+  },
+  {
+    "id": "list_kab_05",
+    "category": "list_kabkota",
+    "query": "apa aja kabupaten di Sumatera Barat?",
+    "instruction": "Tampilkan daftar kabupaten/kota di Sumatera Barat",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Sumatera Barat"
+    }
+  },
+  {
+    "id": "list_kab_06",
+    "category": "list_kabkota",
+    "query": "kabupaten kota di Sulawesi Selatan",
+    "instruction": "Tampilkan daftar kabupaten/kota di Sulawesi Selatan",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Sulawesi Selatan"
+    }
+  },
+  {
+    "id": "list_kab_07",
+    "category": "list_kabkota",
+    "query": "kabupaten di Papua",
+    "instruction": "Tampilkan daftar kabupaten/kota di Papua",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Papua"
+    }
+  },
+  {
+    "id": "list_kab_08",
+    "category": "list_kabkota",
+    "query": "ada kabupaten apa saja di Aceh?",
+    "instruction": "Tampilkan daftar kabupaten/kota di Aceh",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Aceh"
+    }
+  },
+  {
+    "id": "list_kab_09",
+    "category": "list_kabkota",
+    "query": "kabupaten di Banten",
+    "instruction": "Tampilkan daftar kabupaten/kota di Banten",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Banten"
+    }
+  },
+  {
+    "id": "list_kab_10",
+    "category": "list_kabkota",
+    "query": "kabupaten kota di Nusa Tenggara Timur",
+    "instruction": "Tampilkan daftar kabupaten/kota di Nusa Tenggara Timur",
+    "expected_tool": "tool_list_kabkota",
+    "expected_args": {
+      "provinsi": "Nusa Tenggara Timur"
+    }
+  },
+  {
+    "id": "list_kec_01",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Kota Bandung apa aja?",
+    "instruction": "Tampilkan daftar kecamatan di Kota Bandung, Jawa Barat",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Jawa Barat",
+      "kabkota": "Kota Bandung"
+    }
+  },
+  {
+    "id": "list_kec_02",
+    "category": "list_kecamatan",
+    "query": "apa saja kecamatan di Kota Surabaya?",
+    "instruction": "Tampilkan daftar kecamatan di Kota Surabaya, Jawa Timur",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Jawa Timur",
+      "kabkota": "Kota Surabaya"
+    }
+  },
+  {
+    "id": "list_kec_03",
+    "category": "list_kecamatan",
+    "query": "kecamatan yang ada di Kabupaten Bogor?",
+    "instruction": "Tampilkan daftar kecamatan di Kabupaten Bogor, Jawa Barat",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Jawa Barat",
+      "kabkota": "Kabupaten Bogor"
+    }
+  },
+  {
+    "id": "list_kec_04",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Kota Medan",
+    "instruction": "Tampilkan daftar kecamatan di Kota Medan, Sumatera Utara",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Sumatera Utara",
+      "kabkota": "Kota Medan"
+    }
+  },
+  {
+    "id": "list_kec_05",
+    "category": "list_kecamatan",
+    "query": "daftar kecamatan di Kota Padang",
+    "instruction": "Tampilkan daftar kecamatan di Kota Padang, Sumatera Barat",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Sumatera Barat",
+      "kabkota": "Kota Padang"
+    }
+  },
+  {
+    "id": "list_kec_06",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Kota Makassar",
+    "instruction": "Tampilkan daftar kecamatan di Kota Makassar, Sulawesi Selatan",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Sulawesi Selatan",
+      "kabkota": "Kota Makassar"
+    }
+  },
+  {
+    "id": "list_kec_07",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Jayapura",
+    "instruction": "Tampilkan daftar kecamatan di Kota Jayapura, Papua",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Papua",
+      "kabkota": "Kota Jayapura"
+    }
+  },
+  {
+    "id": "list_kec_08",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Banda Aceh",
+    "instruction": "Tampilkan daftar kecamatan di Kota Banda Aceh, Aceh",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Aceh",
+      "kabkota": "Kota Banda Aceh"
+    }
+  },
+  {
+    "id": "list_kec_09",
+    "category": "list_kecamatan",
+    "query": "kecamatan di Tangerang",
+    "instruction": "Tampilkan daftar kecamatan di Kota Tangerang, Banten",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "Banten",
+      "kabkota": "Kota Tangerang"
+    }
+  },
+  {
+    "id": "list_kec_10",
+    "category": "list_kecamatan",
+    "query": "kecamatan apa saja di Kabupaten Sleman?",
+    "instruction": "Tampilkan daftar kecamatan di Kabupaten Sleman, DI Yogyakarta",
+    "expected_tool": "tool_list_kecamatan",
+    "expected_args": {
+      "provinsi": "DI Yogyakarta",
+      "kabkota": "Kabupaten Sleman"
+    }
+  },
+  {
+    "id": "list_desa_01",
+    "category": "list_desa",
+    "query": "desa apa saja yang ada di kecamatan Tebet, Jakarta Selatan?",
+    "instruction": "Tampilkan daftar desa/kelurahan di Tebet, Kota Jakarta Selatan, DKI Jakarta",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "DKI Jakarta",
+      "kabkota": "Kota Jakarta Selatan",
+      "kecamatan": "Tebet"
+    }
+  },
+  {
+    "id": "list_desa_02",
+    "category": "list_desa",
+    "query": "daftar desa di kecamatan Cibinong, Kabupaten Bogor",
+    "instruction": "Tampilkan daftar desa/kelurahan di Cibinong, Kabupaten Bogor, Jawa Barat",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Jawa Barat",
+      "kabkota": "Kabupaten Bogor",
+      "kecamatan": "Cibinong"
+    }
+  },
+  {
+    "id": "list_desa_03",
+    "category": "list_desa",
+    "query": "desa di kecamatan Medan Helvetia, Kota Medan",
+    "instruction": "Tampilkan daftar desa/kelurahan di Medan Helvetia, Kota Medan, Sumatera Utara",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Sumatera Utara",
+      "kabkota": "Kota Medan",
+      "kecamatan": "Medan Helvetia"
+    }
+  },
+  {
+    "id": "list_desa_04",
+    "category": "list_desa",
+    "query": "kelurahan di kecamatan Tamalanrea Makassar",
+    "instruction": "Tampilkan daftar desa/kelurahan di Tamalanrea, Kota Makassar, Sulawesi Selatan",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Sulawesi Selatan",
+      "kabkota": "Kota Makassar",
+      "kecamatan": "Tamalanrea"
+    }
+  },
+  {
+    "id": "list_desa_05",
+    "category": "list_desa",
+    "query": "desa di kecamatan Abepura",
+    "instruction": "Tampilkan daftar desa/kelurahan di Abepura, Kota Jayapura, Papua",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Papua",
+      "kabkota": "Kota Jayapura",
+      "kecamatan": "Abepura"
+    }
+  },
+  {
+    "id": "list_desa_06",
+    "category": "list_desa",
+    "query": "desa di kecamatan Serpong Kota Tangerang Selatan",
+    "instruction": "Tampilkan daftar desa/kelurahan di Serpong, Kota Tangerang Selatan, Banten",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Banten",
+      "kabkota": "Kota Tangerang Selatan",
+      "kecamatan": "Serpong"
+    }
+  },
+  {
+    "id": "list_desa_07",
+    "category": "list_desa",
+    "query": "kelurahan apa saja di kecamatan Coblong Bandung?",
+    "instruction": "Tampilkan daftar desa/kelurahan di Coblong, Kota Bandung, Jawa Barat",
+    "expected_tool": "tool_list_desa",
+    "expected_args": {
+      "provinsi": "Jawa Barat",
+      "kabkota": "Kota Bandung",
+      "kecamatan": "Coblong"
+    }
+  },
+  {
+    "id": "history_01",
+    "category": "history",
+    "query": "tadi aku nanya apa ya?",
+    "instruction": "Ambil 1 giliran percakapan terakhir untuk melihat apa yang ditanyakan pengguna sebelumnya",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_02",
+    "category": "history",
+    "query": "coba ulangi jawaban kamu sebelumnya",
+    "instruction": "Ambil 1 giliran terakhir untuk mengulang respons asisten terakhir",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_03",
+    "category": "history",
+    "query": "apa yang kita bahas dari tadi?",
+    "instruction": "Ambil 5 giliran terakhir dari riwayat percakapan",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 5
+    }
+  },
+  {
+    "id": "history_04",
+    "category": "history",
+    "query": "kota apa yang tadi barusan aku tanyakan cuacanya?",
+    "instruction": "Ambil 1 giliran terakhir untuk menemukan kota yang ditanyakan pengguna",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_05",
+    "category": "history",
+    "query": "lihat histori percakapan 2 pesan terakhir",
+    "instruction": "Ambil 2 giliran percakapan terakhir",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 2
+    }
+  },
+  {
+    "id": "history_06",
+    "category": "history",
+    "query": "aku lupa tadi nanya soal apa, bisa ingetin?",
+    "instruction": "Ambil 1 giliran terakhir untuk mengingatkan pengguna",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_07",
+    "category": "history",
+    "query": "jawaban kamu tadi tentang cuaca gimana sih?",
+    "instruction": "Ambil 1 giliran terakhir untuk menemukan respons terkait cuaca",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_08",
+    "category": "history",
+    "query": "bisa tampilkan semua percakapan kita?",
+    "instruction": "Ambil 10 giliran terakhir dari riwayat percakapan",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 10
+    }
+  },
+  {
+    "id": "history_09",
+    "category": "history",
+    "query": "pesan pertama aku tadi apa ya?",
+    "instruction": "Ambil 10 giliran terakhir dari riwayat percakapan untuk menemukan pesan pertama pengguna",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 10
+    }
+  },
+  {
+    "id": "history_10",
+    "category": "history",
+    "query": "apa yang barusan kamu bilang?",
+    "instruction": "Ambil 1 giliran percakapan terakhir",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_11",
+    "category": "history",
+    "query": "ringkas percakapan kita dari awal dong",
+    "instruction": "Ambil 10 giliran terakhir dari riwayat percakapan untuk dirangkum",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 10
+    }
+  },
+  {
+    "id": "history_12",
+    "category": "history",
+    "query": "tadi kan aku tanya soal peringatan cuaca, hasilnya apa?",
+    "instruction": "Ambil 1 giliran terakhir untuk menemukan respons peringatan cuaca",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 1
+    }
+  },
+  {
+    "id": "history_13",
+    "category": "history",
+    "query": "bandingkan jawaban cuaca yang tadi dengan yang sekarang",
+    "instruction": "Ambil 5 giliran terakhir dari riwayat percakapan untuk perbandingan",
+    "expected_tool": "get_previous_turn_history",
+    "expected_args": {
+      "n": 5
+    }
+  },
+  {
+    "id": "ambiguous_01",
+    "category": "ambiguous",
+    "query": "cuaca di kecamatan mana saja di Bogor yang hujan?",
+    "instruction": "Ambil prakiraan cuaca untuk Bogor",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bogor"
+    },
+    "note": "Asks about weather conditions, not a list of districts"
+  },
+  {
+    "id": "ambiguous_02",
+    "category": "ambiguous",
+    "query": "daerah mana di Bandung yang paling panas hari ini?",
+    "instruction": "Ambil prakiraan cuaca untuk Bandung",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bandung"
+    },
+    "note": "Asking about temperature (weather), not listing regions"
+  },
+  {
+    "id": "ambiguous_03",
+    "category": "ambiguous",
+    "query": "hujan di mana aja sekarang di Jakarta?",
+    "instruction": "Ambil prakiraan cuaca untuk Jakarta",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jakarta"
+    },
+    "note": "About rain conditions, not listing areas"
+  },
+  {
+    "id": "ambiguous_04",
+    "category": "ambiguous",
+    "query": "wilayah Bandung yang cuacanya bagus buat liburan",
+    "instruction": "Ambil prakiraan cuaca untuk Bandung",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bandung"
+    },
+    "note": "Weather-related question despite mentioning 'wilayah'"
+  },
+  {
+    "id": "ambiguous_05",
+    "category": "ambiguous",
+    "query": "ada daerah di NTT yang kena peringatan cuaca gak?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {},
+    "note": "About weather warnings, not listing regions"
+  },
+  {
+    "id": "ambiguous_06",
+    "category": "ambiguous",
+    "query": "desa mana aja yang banjir di Demak?",
+    "instruction": "Ambil prakiraan cuaca untuk Demak",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Demak"
+    },
+    "note": "Asking about floods (weather), not listing administrative villages"
+  },
+  {
+    "id": "ambiguous_07",
+    "category": "ambiguous",
+    "query": "daerah rawan longsor di Jawa Barat",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {},
+    "note": "Disaster related, not an administrative list"
+  },
+  {
+    "id": "ambiguous_08",
+    "category": "ambiguous",
+    "query": "wilayah Jakarta yang hujan terus",
+    "instruction": "Ambil prakiraan cuaca untuk Jakarta",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jakarta"
+    },
+    "note": "Weather related"
+  },
+  {
+    "id": "ambiguous_09",
+    "category": "ambiguous",
+    "query": "kecamatan di Bekasi yang tergenang air",
+    "instruction": "Ambil prakiraan cuaca untuk Bekasi",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bekasi"
+    },
+    "note": "Weather related, not a pure list"
+  },
+  {
+    "id": "ambiguous_10",
+    "category": "ambiguous",
+    "query": "ada peringatan untuk provinsi mana aja?",
+    "instruction": "Ambil peringatan dini cuaca ekstrem yang sedang aktif di seluruh Indonesia",
+    "expected_tool": "get_weather_warnings",
+    "expected_args": {},
+    "note": "Needs weather warnings, not a list of provinces"
+  },
+  {
+    "id": "edge_01",
+    "category": "edge_case",
+    "query": "cuaca Bandung",
+    "instruction": "Ambil prakiraan cuaca untuk Bandung",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bandung"
+    },
+    "note": "Minimal query — should NOT expand to 'Kota Bandung' or fabricate adm4"
+  },
+  {
+    "id": "edge_02",
+    "category": "edge_case",
+    "query": "cuaca di Jogja besok",
+    "instruction": "Ambil prakiraan cuaca untuk Jogja",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jogja"
+    },
+    "note": "Alias 'Jogja' diteruskan apa adanya oleh tahap tool; ekspansi alias (bila ada) adalah tugas tahap planner, bukan tahap tool"
+  },
+  {
+    "id": "edge_03",
+    "category": "edge_case",
+    "query": "cuaca jaksel hari ini",
+    "instruction": "Ambil prakiraan cuaca untuk Jakarta Selatan",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jakarta Selatan"
+    },
+    "note": "Singkatan 'jaksel' sudah di-resolve menjadi 'Jakarta Selatan' oleh tahap planner di instruksi; tahap tool tinggal menyalin apa adanya"
+  },
+  {
+    "id": "edge_04",
+    "category": "edge_case",
+    "query": "cuaca Jkt",
+    "instruction": "Ambil prakiraan cuaca untuk Jakarta",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Jakarta"
+    },
+    "note": "Alias for Jakarta"
+  },
+  {
+    "id": "edge_05",
+    "category": "edge_case",
+    "query": "kondisi bali skrg",
+    "instruction": "Ambil prakiraan cuaca untuk Bali",
+    "expected_tool": "get_weather_forecast",
+    "expected_args": {
+      "location": "Bali"
+    },
+    "note": "Colloquial 'skrg' for sekarang"
+  }
+]
