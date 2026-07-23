@@ -1,8 +1,6 @@
 [
   {
     "id": "ret_suc_glos_001",
-    "category": "retrieval_success",
-    "query": "Apa itu climatological network?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatological_network"
@@ -10,7 +8,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -30,8 +27,6 @@
   },
   {
     "id": "ret_suc_glos_002",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan illumination climate?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_i_illumination_climate"
@@ -39,7 +34,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -59,8 +53,6 @@
   },
   {
     "id": "ret_suc_glos_003",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi lapisan ozon",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_o_ozone_layer"
@@ -68,7 +60,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -88,8 +79,6 @@
   },
   {
     "id": "ret_suc_glos_004",
-    "category": "retrieval_success",
-    "query": "Definisi tundra adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_tundra"
@@ -97,7 +86,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -117,8 +105,6 @@
   },
   {
     "id": "ret_suc_glos_005",
-    "category": "retrieval_success",
-    "query": "Apa arti periodicity of climate?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_periodicity_of_climate"
@@ -126,7 +112,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -146,8 +131,6 @@
   },
   {
     "id": "ret_suc_glos_006",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang data klimatologis",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatological_data"
@@ -155,7 +138,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -175,8 +157,6 @@
   },
   {
     "id": "ret_suc_glos_007",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian levante?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_l_levante"
@@ -184,7 +164,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -204,8 +183,6 @@
   },
   {
     "id": "ret_suc_glos_008",
-    "category": "retrieval_success",
-    "query": "Apa pengertian isobaric analysis dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_i_isobaric_analysis"
@@ -213,7 +190,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -233,8 +209,6 @@
   },
   {
     "id": "ret_suc_glos_009",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah albedo",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_albedo"
@@ -242,7 +216,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -262,8 +235,6 @@
   },
   {
     "id": "ret_suc_glos_010",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari isohel?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_i_isohel"
@@ -271,7 +242,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -291,8 +261,6 @@
   },
   {
     "id": "ret_suc_glos_011",
-    "category": "retrieval_success",
-    "query": "Apa itu climatological standard normals?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatological_standard_normals"
@@ -300,7 +268,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -320,8 +287,6 @@
   },
   {
     "id": "ret_suc_glos_012",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan iklim prasejarah?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_prehistoric_climate"
@@ -329,7 +294,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -349,8 +313,6 @@
   },
   {
     "id": "ret_suc_glos_013",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi night wind",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_n_night_wind"
@@ -358,7 +320,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -378,8 +339,6 @@
   },
   {
     "id": "ret_suc_glos_014",
-    "category": "retrieval_success",
-    "query": "Definisi tropical air adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_tropical_air"
@@ -387,7 +346,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -407,8 +365,6 @@
   },
   {
     "id": "ret_suc_glos_015",
-    "category": "retrieval_success",
-    "query": "Apa arti anemometer?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_anemometer"
@@ -416,7 +372,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -436,8 +391,6 @@
   },
   {
     "id": "ret_suc_glos_016",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang isanomalous line",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_i_isanomalous_line"
@@ -445,7 +398,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -465,8 +417,6 @@
   },
   {
     "id": "ret_suc_glos_017",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian eye of the storm?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_e_eye_of_the_storm"
@@ -474,7 +424,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -494,8 +443,6 @@
   },
   {
     "id": "ret_suc_glos_018",
-    "category": "retrieval_success",
-    "query": "Apa pengertian pisah, pemisah klimatik dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatic_divide"
@@ -503,7 +450,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -523,8 +469,6 @@
   },
   {
     "id": "ret_suc_glos_019",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah local wind",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_l_local_wind"
@@ -532,7 +476,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -552,8 +495,6 @@
   },
   {
     "id": "ret_suc_glos_020",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari wind rose?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_w_wind_rose"
@@ -561,7 +502,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -581,8 +521,6 @@
   },
   {
     "id": "ret_suc_glos_021",
-    "category": "retrieval_success",
-    "query": "Apa itu balon pilot?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_pilot_balloon"
@@ -590,7 +528,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -610,8 +547,6 @@
   },
   {
     "id": "ret_suc_glos_022",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan accessory cloud?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_accessory_cloud"
@@ -619,7 +554,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -639,8 +573,6 @@
   },
   {
     "id": "ret_suc_glos_023",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi aeolian",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_aeolian"
@@ -648,7 +580,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -668,8 +599,6 @@
   },
   {
     "id": "ret_suc_glos_024",
-    "category": "retrieval_success",
-    "query": "Definisi kelebatan hujan adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_r_rainfall_intensity"
@@ -677,7 +606,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -697,8 +625,6 @@
   },
   {
     "id": "ret_suc_glos_025",
-    "category": "retrieval_success",
-    "query": "Apa arti climatological station-pressure?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatological_station_pressure"
@@ -706,7 +632,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -726,8 +651,6 @@
   },
   {
     "id": "ret_suc_glos_026",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang mean monthly minimum temperature",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_mean_monthly_minimum_temperature"
@@ -735,7 +658,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -755,8 +677,6 @@
   },
   {
     "id": "ret_suc_glos_027",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian udara benua?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_continental_air"
@@ -764,7 +684,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -784,8 +703,6 @@
   },
   {
     "id": "ret_suc_glos_028",
-    "category": "retrieval_success",
-    "query": "Apa pengertian humidity index dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_h_humidity_index"
@@ -793,7 +710,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -813,8 +729,6 @@
   },
   {
     "id": "ret_suc_glos_029",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah temperature efficiency ratio",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_temperature_efficiency_ratio"
@@ -822,7 +736,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -842,8 +755,6 @@
   },
   {
     "id": "ret_suc_glos_030",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari iklim makro?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_macroclimate"
@@ -851,7 +762,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -871,8 +781,6 @@
   },
   {
     "id": "ret_suc_glos_031",
-    "category": "retrieval_success",
-    "query": "Apa itu climate modification?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climate_modification"
@@ -880,7 +788,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -900,8 +807,6 @@
   },
   {
     "id": "ret_suc_glos_032",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan rainfall frequency?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_r_rainfall_frequency"
@@ -909,7 +814,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -929,8 +833,6 @@
   },
   {
     "id": "ret_suc_glos_033",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi absorptansi",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_absorptance"
@@ -938,7 +840,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -958,8 +859,6 @@
   },
   {
     "id": "ret_suc_glos_034",
-    "category": "retrieval_success",
-    "query": "Definisi whiteout adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_w_whiteout"
@@ -967,7 +866,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -987,8 +885,6 @@
   },
   {
     "id": "ret_suc_glos_035",
-    "category": "retrieval_success",
-    "query": "Apa arti meteorologist?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_meteorologist"
@@ -996,7 +892,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1016,8 +911,6 @@
   },
   {
     "id": "ret_suc_glos_036",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang aklimatisasi",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_acclimatization"
@@ -1025,7 +918,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1045,8 +937,6 @@
   },
   {
     "id": "ret_suc_glos_037",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian Thornthwaite climatic classification?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_thornthwaite_climatic_classification"
@@ -1054,7 +944,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1074,8 +963,6 @@
   },
   {
     "id": "ret_suc_glos_038",
-    "category": "retrieval_success",
-    "query": "Apa pengertian freezing drizzle dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_f_freezing_drizzle"
@@ -1083,7 +970,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1103,8 +989,6 @@
   },
   {
     "id": "ret_suc_glos_039",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah TAFOR",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_tafor"
@@ -1112,7 +996,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1132,8 +1015,6 @@
   },
   {
     "id": "ret_suc_glos_040",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari trade wind belt?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_trade_wind_belt"
@@ -1141,7 +1022,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1161,8 +1041,6 @@
   },
   {
     "id": "ret_suc_glos_041",
-    "category": "retrieval_success",
-    "query": "Apa itu antarctic circle?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_antarctic_circle"
@@ -1170,7 +1048,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1190,8 +1067,6 @@
   },
   {
     "id": "ret_suc_glos_042",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan tekanan rendah monsun?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_monsoon_low"
@@ -1199,7 +1074,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1219,8 +1093,6 @@
   },
   {
     "id": "ret_suc_glos_043",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi absolute monthly maximum temperature",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_absolute_monthly_maximum_temperature"
@@ -1228,7 +1100,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1248,8 +1119,6 @@
   },
   {
     "id": "ret_suc_glos_044",
-    "category": "retrieval_success",
-    "query": "Definisi meteorological site adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_meteorological_site"
@@ -1257,7 +1126,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1277,8 +1145,6 @@
   },
   {
     "id": "ret_suc_glos_045",
-    "category": "retrieval_success",
-    "query": "Apa arti aerologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_aerology"
@@ -1286,7 +1152,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1306,8 +1171,6 @@
   },
   {
     "id": "ret_suc_glos_046",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang zonal wind",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_z_zonal_wind"
@@ -1315,7 +1178,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1335,8 +1197,6 @@
   },
   {
     "id": "ret_suc_glos_047",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian koembang?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_k_koembang"
@@ -1344,7 +1204,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1364,8 +1223,6 @@
   },
   {
     "id": "ret_suc_glos_048",
-    "category": "retrieval_success",
-    "query": "Apa pengertian local mean time dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_l_local_mean_time"
@@ -1373,7 +1230,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1393,8 +1249,6 @@
   },
   {
     "id": "ret_suc_glos_049",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah agroclimatic index",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_agroclimatic_index"
@@ -1402,7 +1256,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1422,8 +1275,6 @@
   },
   {
     "id": "ret_suc_glos_050",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari aeronautical meteorology?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_aeronautical_meteorology"
@@ -1431,7 +1282,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "easy",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1451,8 +1301,6 @@
   },
   {
     "id": "ret_suc_glos_051",
-    "category": "retrieval_success",
-    "query": "Apa itu laju susut adiabatik?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_adiabatic_lapse_rate"
@@ -1460,7 +1308,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1480,8 +1327,6 @@
   },
   {
     "id": "ret_suc_glos_052",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan z–r relation?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_z_zr_relation"
@@ -1489,7 +1334,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1509,8 +1353,6 @@
   },
   {
     "id": "ret_suc_glos_053",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi atmospheric river",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_atmospheric_river"
@@ -1518,7 +1360,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1538,8 +1379,6 @@
   },
   {
     "id": "ret_suc_glos_054",
-    "category": "retrieval_success",
-    "query": "Definisi awan cerobong adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_chimney_cloud"
@@ -1547,7 +1386,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1567,8 +1405,6 @@
   },
   {
     "id": "ret_suc_glos_055",
-    "category": "retrieval_success",
-    "query": "Apa arti wind recorder?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_w_wind_recorder"
@@ -1576,7 +1412,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1596,8 +1431,6 @@
   },
   {
     "id": "ret_suc_glos_056",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang paesa",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_paesa"
@@ -1605,7 +1438,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1625,8 +1457,6 @@
   },
   {
     "id": "ret_suc_glos_057",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian lama penyinaran matahari nisbi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_r_relative_sunshine_duration"
@@ -1634,7 +1464,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1654,8 +1483,6 @@
   },
   {
     "id": "ret_suc_glos_058",
-    "category": "retrieval_success",
-    "query": "Apa pengertian cross wind dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_cross_wind"
@@ -1663,7 +1490,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1683,8 +1509,6 @@
   },
   {
     "id": "ret_suc_glos_059",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah air",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_air"
@@ -1692,7 +1516,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1712,8 +1535,6 @@
   },
   {
     "id": "ret_suc_glos_060",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari konfluens?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_confluence"
@@ -1721,7 +1542,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1741,8 +1561,6 @@
   },
   {
     "id": "ret_suc_glos_061",
-    "category": "retrieval_success",
-    "query": "Apa itu acoustic thermometer?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_acoustic_thermometer"
@@ -1750,7 +1568,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1770,8 +1587,6 @@
   },
   {
     "id": "ret_suc_glos_062",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan boreal forest?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_b_boreal_forest"
@@ -1779,7 +1594,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1799,8 +1613,6 @@
   },
   {
     "id": "ret_suc_glos_063",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi rezim klimatik; rezim iklim",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatic_regime"
@@ -1808,7 +1620,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1828,8 +1639,6 @@
   },
   {
     "id": "ret_suc_glos_064",
-    "category": "retrieval_success",
-    "query": "Definisi global warming adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_g_global_warming"
@@ -1837,7 +1646,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1857,8 +1665,6 @@
   },
   {
     "id": "ret_suc_glos_065",
-    "category": "retrieval_success",
-    "query": "Apa arti precipitation?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_precipitation"
@@ -1866,7 +1672,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1886,8 +1691,6 @@
   },
   {
     "id": "ret_suc_glos_066",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang UNFCCC",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_u_unfccc"
@@ -1895,7 +1698,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1915,8 +1717,6 @@
   },
   {
     "id": "ret_suc_glos_067",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian dendroclimatology?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_d_dendroclimatology"
@@ -1924,7 +1724,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1944,8 +1743,6 @@
   },
   {
     "id": "ret_suc_glos_068",
-    "category": "retrieval_success",
-    "query": "Apa pengertian actual evapotranspiration dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_actual_evapotranspiration"
@@ -1953,7 +1750,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -1973,8 +1769,6 @@
   },
   {
     "id": "ret_suc_glos_069",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah panas laten",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_l_latent_heat"
@@ -1982,7 +1776,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2002,8 +1795,6 @@
   },
   {
     "id": "ret_suc_glos_070",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari steppe climate?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_s_steppe_climate"
@@ -2011,7 +1802,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2031,8 +1821,6 @@
   },
   {
     "id": "ret_suc_glos_071",
-    "category": "retrieval_success",
-    "query": "Apa itu meridional wind?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_meridional_wind"
@@ -2040,7 +1828,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2060,8 +1847,6 @@
   },
   {
     "id": "ret_suc_glos_072",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan angin bajak?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_plow_wind"
@@ -2069,7 +1854,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2089,8 +1873,6 @@
   },
   {
     "id": "ret_suc_glos_073",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi windshear",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_w_windshear"
@@ -2098,7 +1880,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2118,8 +1899,6 @@
   },
   {
     "id": "ret_suc_glos_074",
-    "category": "retrieval_success",
-    "query": "Definisi climatic vacillation adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatic_vacillation"
@@ -2127,7 +1906,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2147,8 +1925,6 @@
   },
   {
     "id": "ret_suc_glos_075",
-    "category": "retrieval_success",
-    "query": "Apa arti virga?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_v_virga"
@@ -2156,7 +1932,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2176,8 +1951,6 @@
   },
   {
     "id": "ret_suc_glos_076",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang thermometer screen",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_thermometer_screen"
@@ -2185,7 +1958,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2205,8 +1977,6 @@
   },
   {
     "id": "ret_suc_glos_077",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian climatic therapy?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_climatic_therapy"
@@ -2214,7 +1984,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2234,8 +2003,6 @@
   },
   {
     "id": "ret_suc_glos_078",
-    "category": "retrieval_success",
-    "query": "Apa pengertian kelembapan mutlak dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_absolute_humidity"
@@ -2243,7 +2010,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2263,8 +2029,6 @@
   },
   {
     "id": "ret_suc_glos_079",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah agricultural meteorology",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_agricultural_meteorology"
@@ -2272,7 +2036,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2292,8 +2055,6 @@
   },
   {
     "id": "ret_suc_glos_080",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari wintem?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_w_wintem"
@@ -2301,7 +2062,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2321,8 +2081,6 @@
   },
   {
     "id": "ret_suc_glos_081",
-    "category": "retrieval_success",
-    "query": "Apa itu air mampu curah?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_precipitable_water"
@@ -2330,7 +2088,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2350,8 +2107,6 @@
   },
   {
     "id": "ret_suc_glos_082",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan meteorological balloon?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_meteorological_balloon"
@@ -2359,7 +2114,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2379,8 +2133,6 @@
   },
   {
     "id": "ret_suc_glos_083",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi precipitation-evaporation quotient",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_p_precipitation_evaporation_quotient"
@@ -2388,7 +2140,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2408,8 +2159,6 @@
   },
   {
     "id": "ret_suc_glos_084",
-    "category": "retrieval_success",
-    "query": "Definisi suhu bola basah termodinamika (Tw) adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_thermodynamic_wet_bulb_temperature_tw"
@@ -2417,7 +2166,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2437,8 +2185,6 @@
   },
   {
     "id": "ret_suc_glos_085",
-    "category": "retrieval_success",
-    "query": "Apa arti orographic cloud?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_o_orographic_cloud"
@@ -2446,7 +2192,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2466,8 +2211,6 @@
   },
   {
     "id": "ret_suc_glos_086",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang cloud base height",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_cloud_base_height"
@@ -2475,7 +2218,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2495,8 +2237,6 @@
   },
   {
     "id": "ret_suc_glos_087",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian ikhtisar klimatologis tahunan?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_annual_climatological_summary"
@@ -2504,7 +2244,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2524,8 +2263,6 @@
   },
   {
     "id": "ret_suc_glos_088",
-    "category": "retrieval_success",
-    "query": "Apa pengertian monthly summary dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_monthly_summary"
@@ -2533,7 +2270,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2553,8 +2289,6 @@
   },
   {
     "id": "ret_suc_glos_089",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah temperate westerly index",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_temperate_westerly_index"
@@ -2562,7 +2296,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2582,8 +2315,6 @@
   },
   {
     "id": "ret_suc_glos_090",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari barometer baku mutlak?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_absolute_standard_barometer"
@@ -2591,7 +2322,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2611,8 +2341,6 @@
   },
   {
     "id": "ret_suc_glos_091",
-    "category": "retrieval_success",
-    "query": "Apa itu FBL?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_f_fbl"
@@ -2620,7 +2348,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2640,8 +2367,6 @@
   },
   {
     "id": "ret_suc_glos_092",
-    "category": "retrieval_success",
-    "query": "Apa yang dimaksud dengan tree climate?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_tree_climate"
@@ -2649,7 +2374,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2669,8 +2393,6 @@
   },
   {
     "id": "ret_suc_glos_093",
-    "category": "retrieval_success",
-    "query": "Jelaskan definisi khatulistiwa termal",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_t_thermal_equator"
@@ -2678,7 +2400,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2698,8 +2419,6 @@
   },
   {
     "id": "ret_suc_glos_094",
-    "category": "retrieval_success",
-    "query": "Definisi station documentation adalah",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_s_station_documentation"
@@ -2707,7 +2426,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2727,8 +2445,6 @@
   },
   {
     "id": "ret_suc_glos_095",
-    "category": "retrieval_success",
-    "query": "Apa arti ceiling?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_c_ceiling"
@@ -2736,7 +2452,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2756,8 +2471,6 @@
   },
   {
     "id": "ret_suc_glos_096",
-    "category": "retrieval_success",
-    "query": "Jelaskan tentang angin santa anna",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_s_santa_anna"
@@ -2765,7 +2478,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2785,8 +2497,6 @@
   },
   {
     "id": "ret_suc_glos_097",
-    "category": "retrieval_success",
-    "query": "Bagaimana pengertian longitudinal wind?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_l_longitudinal_wind"
@@ -2794,7 +2504,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2814,8 +2523,6 @@
   },
   {
     "id": "ret_suc_glos_098",
-    "category": "retrieval_success",
-    "query": "Apa pengertian monthly climatological summary dalam meteorologi?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_m_monthly_climatological_summary"
@@ -2823,7 +2530,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2843,8 +2549,6 @@
   },
   {
     "id": "ret_suc_glos_099",
-    "category": "retrieval_success",
-    "query": "Tolong jelaskan istilah absolute topography",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_a_absolute_topography"
@@ -2852,7 +2556,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2872,8 +2575,6 @@
   },
   {
     "id": "ret_suc_glos_100",
-    "category": "retrieval_success",
-    "query": "Apa definisi dari soil moisture?",
     "expected_source_type": "glossary",
     "relevant_chunk_ids": [
       "glossary_climate4life_s_soil_moisture"
@@ -2881,7 +2582,6 @@
     "relevant_topics": [
       "Glosarium"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "glossary",
@@ -2901,8 +2601,6 @@
   },
   {
     "id": "ret_suc_bmkg_001",
-    "category": "retrieval_success",
-    "query": "Status ENSO Dasarian I Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2026_dasarian_i_maret_2026_p04_analisis_prediksi_enso"
@@ -2910,7 +2608,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -2928,8 +2625,6 @@
   },
   {
     "id": "ret_suc_bmkg_002",
-    "category": "retrieval_success",
-    "query": "Analisis ENSO pada Dasarian III Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2025_dasarian_iii_februari_2025_p04_analisis_prediksi_enso"
@@ -2937,7 +2632,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -2955,8 +2649,6 @@
   },
   {
     "id": "ret_suc_bmkg_003",
-    "category": "retrieval_success",
-    "query": "Bagaimana kondisi ENSO Dasarian III Maret 2025?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p04_analisis_prediksi_enso"
@@ -2964,7 +2656,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -2982,8 +2673,6 @@
   },
   {
     "id": "ret_suc_bmkg_004",
-    "category": "retrieval_success",
-    "query": "Prediksi ENSO Dasarian III Januari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_januari_2026_dasarian_iii_januari_2026_p04_analisis_prediksi_enso"
@@ -2991,7 +2680,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3009,8 +2697,6 @@
   },
   {
     "id": "ret_suc_bmkg_005",
-    "category": "retrieval_success",
-    "query": "Analisis dan prediksi ENSO Dasarian II Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_juni_2025_dasarian_ii_juni_2025_p04_analisis_prediksi_enso"
@@ -3018,7 +2704,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3036,8 +2721,6 @@
   },
   {
     "id": "ret_suc_bmkg_006",
-    "category": "retrieval_success",
-    "query": "Status ENSO Dasarian III Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_mei_2025_dasarian_iii_mei_2025_p04_analisis_prediksi_enso"
@@ -3045,7 +2728,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3063,8 +2745,6 @@
   },
   {
     "id": "ret_suc_bmkg_007",
-    "category": "retrieval_success",
-    "query": "Analisis ENSO pada Dasarian III Januari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_januari_2026_dasarian_iii_januari_2026_p04_analisis_prediksi_enso"
@@ -3072,7 +2752,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3090,8 +2769,6 @@
   },
   {
     "id": "ret_suc_bmkg_008",
-    "category": "retrieval_success",
-    "query": "Kondisi dan analisis ENSO pada Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p04_analisis_prediksi_enso"
@@ -3099,7 +2776,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3117,8 +2793,6 @@
   },
   {
     "id": "ret_suc_bmkg_009",
-    "category": "retrieval_success",
-    "query": "Prediksi ENSO Dasarian II Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2026_dasarian_ii_februari_2026_p04_analisis_prediksi_enso"
@@ -3126,7 +2800,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3144,8 +2817,6 @@
   },
   {
     "id": "ret_suc_bmkg_010",
-    "category": "retrieval_success",
-    "query": "Analisis dan prediksi ENSO Dasarian III September 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_september_2025_dasarian_iii_september_2025_p04_analisis_prediksi_enso"
@@ -3153,7 +2824,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3171,8 +2841,6 @@
   },
   {
     "id": "ret_suc_bmkg_011",
-    "category": "retrieval_success",
-    "query": "Status ENSO Dasarian I September 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_september_2025_dasarian_i_september_2025_p04_analisis_prediksi_enso"
@@ -3180,7 +2848,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3198,8 +2865,6 @@
   },
   {
     "id": "ret_suc_bmkg_012",
-    "category": "retrieval_success",
-    "query": "Analisis ENSO pada Dasarian I Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2025_dasarian_i_maret_2025_p05_analisis_prediksi_enso"
@@ -3207,7 +2872,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3225,8 +2889,6 @@
   },
   {
     "id": "ret_suc_bmkg_013",
-    "category": "retrieval_success",
-    "query": "Bagaimana kondisi ENSO Dasarian I Mei 2025?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_mei_2025_dasarian_i_mei_2025_p04_analisis_prediksi_enso"
@@ -3234,7 +2896,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3252,8 +2913,6 @@
   },
   {
     "id": "ret_suc_bmkg_014",
-    "category": "retrieval_success",
-    "query": "Prediksi ENSO Dasarian III Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_mei_2025_dasarian_iii_mei_2025_p04_analisis_prediksi_enso"
@@ -3261,7 +2920,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3279,8 +2937,6 @@
   },
   {
     "id": "ret_suc_bmkg_015",
-    "category": "retrieval_success",
-    "query": "Analisis dan prediksi ENSO Dasarian II September 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_september_2025_dasarian_ii_september_2025_p04_analisis_prediksi_enso"
@@ -3288,7 +2944,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3306,8 +2961,6 @@
   },
   {
     "id": "ret_suc_bmkg_016",
-    "category": "retrieval_success",
-    "query": "Analisis IOD Dasarian I Desember 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_desember_2025_dasarian_i_desember_2025_p05_analisis_prediksi_iod"
@@ -3315,7 +2968,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3333,8 +2985,6 @@
   },
   {
     "id": "ret_suc_bmkg_017",
-    "category": "retrieval_success",
-    "query": "Status IOD pada Dasarian I Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2026_dasarian_i_maret_2026_p05_analisis_prediksi_iod"
@@ -3342,7 +2992,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3360,8 +3009,6 @@
   },
   {
     "id": "ret_suc_bmkg_018",
-    "category": "retrieval_success",
-    "query": "Prediksi IOD Dasarian II Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_agustus_2025_dasarian_ii_agustus_2025_p05_analisis_prediksi_iod"
@@ -3369,7 +3016,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3387,8 +3033,6 @@
   },
   {
     "id": "ret_suc_bmkg_019",
-    "category": "retrieval_success",
-    "query": "Kondisi Indian Ocean Dipole Dasarian I November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_november_2025_dasarian_i_november_2025_p05_analisis_prediksi_iod"
@@ -3396,7 +3040,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3414,8 +3057,6 @@
   },
   {
     "id": "ret_suc_bmkg_020",
-    "category": "retrieval_success",
-    "query": "Analisis dan prediksi IOD Dasarian III Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2026_dasarian_iii_maret_2026_p05_analisis_prediksi_iod"
@@ -3423,7 +3064,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3441,8 +3081,6 @@
   },
   {
     "id": "ret_suc_bmkg_021",
-    "category": "retrieval_success",
-    "query": "Analisis IOD Dasarian I Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_februari_2026_dasarian_i_februari_2026_p05_analisis_prediksi_iod"
@@ -3450,7 +3088,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3468,8 +3105,6 @@
   },
   {
     "id": "ret_suc_bmkg_022",
-    "category": "retrieval_success",
-    "query": "Status IOD pada Dasarian III Desember 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_desember_2025_dasarian_iii_desember_2025_p05_analisis_prediksi_iod"
@@ -3477,7 +3112,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3495,8 +3129,6 @@
   },
   {
     "id": "ret_suc_bmkg_023",
-    "category": "retrieval_success",
-    "query": "Prediksi IOD Dasarian III April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_april_2025_dasarian_iii_april_2025_p05_analisis_prediksi_iod"
@@ -3504,7 +3136,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3522,8 +3153,6 @@
   },
   {
     "id": "ret_suc_bmkg_024",
-    "category": "retrieval_success",
-    "query": "Kondisi Indian Ocean Dipole Dasarian I Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_mei_2025_dasarian_i_mei_2025_p05_analisis_prediksi_iod"
@@ -3531,7 +3160,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3549,8 +3177,6 @@
   },
   {
     "id": "ret_suc_bmkg_025",
-    "category": "retrieval_success",
-    "query": "Analisis dan prediksi IOD Dasarian II Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_mei_2025_dasarian_ii_mei_2025_p05_analisis_prediksi_iod"
@@ -3558,7 +3184,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3576,8 +3201,6 @@
   },
   {
     "id": "ret_suc_bmkg_026",
-    "category": "retrieval_success",
-    "query": "Anomali suhu muka laut Dasarian III Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_mei_2025_dasarian_iii_mei_2025_p02_analisis_anomali_suhu_muka_laut"
@@ -3585,7 +3208,6 @@
     "relevant_topics": [
       "ENSO"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3603,8 +3225,6 @@
   },
   {
     "id": "ret_suc_bmkg_027",
-    "category": "retrieval_success",
-    "query": "Prediksi anomali SST Dasarian I April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_april_2025_dasarian_i_april_2025_p03_prediksi_spasial_anomali_sst"
@@ -3612,7 +3232,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3630,8 +3249,6 @@
   },
   {
     "id": "ret_suc_bmkg_028",
-    "category": "retrieval_success",
-    "query": "Kondisi SST pada Dasarian II Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_maret_2025_dasarian_ii_maret_2025_p03_prediksi_spasial_anomali_sst"
@@ -3639,7 +3256,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3657,8 +3273,6 @@
   },
   {
     "id": "ret_suc_bmkg_029",
-    "category": "retrieval_success",
-    "query": "Prediksi spasial anomali SST Dasarian II Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_juli_2025_dasarian_ii_juli_2025_p03_prediksi_spasial_anomali_sst"
@@ -3666,7 +3280,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3684,8 +3297,6 @@
   },
   {
     "id": "ret_suc_bmkg_030",
-    "category": "retrieval_success",
-    "query": "Anomali suhu muka laut Dasarian III April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_april_2025_dasarian_iii_april_2025_p03_prediksi_spasial_anomali_sst"
@@ -3693,7 +3304,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3711,8 +3321,6 @@
   },
   {
     "id": "ret_suc_bmkg_031",
-    "category": "retrieval_success",
-    "query": "Prediksi anomali SST Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p03_prediksi_spasial_anomali_sst"
@@ -3720,7 +3328,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3738,8 +3345,6 @@
   },
   {
     "id": "ret_suc_bmkg_032",
-    "category": "retrieval_success",
-    "query": "Kondisi SST pada Dasarian II April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_april_2025_dasarian_ii_april_2025_p03_prediksi_spasial_anomali_sst"
@@ -3747,7 +3352,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3765,8 +3369,6 @@
   },
   {
     "id": "ret_suc_bmkg_033",
-    "category": "retrieval_success",
-    "query": "Prediksi spasial anomali SST Dasarian III Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_juni_2025_dasarian_iii_juni_2025_p03_prediksi_spasial_anomali_sst"
@@ -3774,7 +3376,6 @@
     "relevant_topics": [
       "SST"
     ],
-    "difficulty": "hard",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3792,8 +3393,6 @@
   },
   {
     "id": "ret_suc_bmkg_034",
-    "category": "retrieval_success",
-    "query": "Dinamika atmosfer laut Dasarian II Desember 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_desember_2025_dasarian_ii_desember_2025_p10_analisis_curah_dan_sifat_hujan_dasarian"
@@ -3801,7 +3400,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3819,8 +3417,6 @@
   },
   {
     "id": "ret_suc_bmkg_035",
-    "category": "retrieval_success",
-    "query": "Analisis curah dan sifat hujan Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p10_analisis_curah_dan_sifat_hujan_dasarian"
@@ -3828,7 +3424,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3846,8 +3441,6 @@
   },
   {
     "id": "ret_suc_bmkg_036",
-    "category": "retrieval_success",
-    "query": "Analisis dinamika atmosfer curah hujan Dasarian III Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_agustus_2025_dasarian_iii_agustus_2025_p09_analisis_curah_dan_sifat_hujan_bulan"
@@ -3855,7 +3448,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3873,8 +3465,6 @@
   },
   {
     "id": "ret_suc_bmkg_037",
-    "category": "retrieval_success",
-    "query": "Analisis curah hujan Dasarian II Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_maret_2026_dasarian_ii_maret_2026_p10_analisis_curah_dan_sifat_hujan_dasarian"
@@ -3882,7 +3472,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3900,8 +3489,6 @@
   },
   {
     "id": "ret_suc_bmkg_038",
-    "category": "retrieval_success",
-    "query": "Kondisi curah hujan pada Dasarian I Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_juni_2025_dasarian_i_juni_2025_p09_analisis_curah_dan_sifat_hujan_bulan"
@@ -3909,7 +3496,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3927,8 +3513,6 @@
   },
   {
     "id": "ret_suc_bmkg_039",
-    "category": "retrieval_success",
-    "query": "Dinamika atmosfer laut Dasarian III Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2025_dasarian_iii_februari_2025_p01_analisis_dinamika_atmosfer_laut"
@@ -3936,7 +3520,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3954,8 +3537,6 @@
   },
   {
     "id": "ret_suc_bmkg_040",
-    "category": "retrieval_success",
-    "query": "Analisis curah dan sifat hujan Dasarian I April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_april_2025_dasarian_i_april_2025_p10_analisis_curah_dan_sifat_hujan_dasarian"
@@ -3963,7 +3544,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -3981,8 +3561,6 @@
   },
   {
     "id": "ret_suc_bmkg_041",
-    "category": "retrieval_success",
-    "query": "Analisis dinamika atmosfer curah hujan Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p09_analisis_curah_dan_sifat_hujan_bulan"
@@ -3990,7 +3568,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4008,8 +3585,6 @@
   },
   {
     "id": "ret_suc_bmkg_042",
-    "category": "retrieval_success",
-    "query": "Analisis curah hujan Dasarian III Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2026_dasarian_iii_maret_2026_p10_analisis_curah_dan_sifat_hujan_dasarian_part1"
@@ -4017,7 +3592,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4035,8 +3609,6 @@
   },
   {
     "id": "ret_suc_bmkg_043",
-    "category": "retrieval_success",
-    "query": "Kondisi curah hujan pada Dasarian I September 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_september_2025_dasarian_i_september_2025_p09_analisis_curah_dan_sifat_hujan_bulan"
@@ -4044,7 +3616,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4062,8 +3633,6 @@
   },
   {
     "id": "ret_suc_bmkg_044",
-    "category": "retrieval_success",
-    "query": "Dinamika atmosfer laut Dasarian II Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2025_dasarian_ii_februari_2025_p01_analisis_dinamika_atmosfer_laut"
@@ -4071,7 +3640,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4089,8 +3657,6 @@
   },
   {
     "id": "ret_suc_bmkg_045",
-    "category": "retrieval_success",
-    "query": "Analisis curah dan sifat hujan Dasarian I Desember 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_desember_2025_dasarian_i_desember_2025_p10_analisis_curah_dan_sifat_hujan_dasarian"
@@ -4098,7 +3664,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4116,8 +3681,6 @@
   },
   {
     "id": "ret_suc_bmkg_046",
-    "category": "retrieval_success",
-    "query": "Peringatan dini curah hujan Dasarian I Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2026_dasarian_i_maret_2026_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4125,7 +3688,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4143,8 +3705,6 @@
   },
   {
     "id": "ret_suc_bmkg_047",
-    "category": "retrieval_success",
-    "query": "Prakiraan curah hujan tinggi Dasarian II Maret 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_maret_2026_dasarian_ii_maret_2026_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4152,7 +3712,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4170,8 +3729,6 @@
   },
   {
     "id": "ret_suc_bmkg_048",
-    "category": "retrieval_success",
-    "query": "Apakah ada peringatan curah hujan tinggi Dasarian III Maret 2026?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2026_dasarian_iii_maret_2026_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4179,7 +3736,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4197,8 +3753,6 @@
   },
   {
     "id": "ret_suc_bmkg_049",
-    "category": "retrieval_success",
-    "query": "Peringatan dini curah hujan tinggi Dasarian III April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_april_2025_dasarian_iii_april_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4206,7 +3760,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4224,8 +3777,6 @@
   },
   {
     "id": "ret_suc_bmkg_050",
-    "category": "retrieval_success",
-    "query": "Peringatan dini curah hujan Dasarian III Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_juni_2025_dasarian_iii_juni_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4233,7 +3784,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4251,8 +3801,6 @@
   },
   {
     "id": "ret_suc_bmkg_051",
-    "category": "retrieval_success",
-    "query": "Prakiraan curah hujan tinggi Dasarian I Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2025_dasarian_i_maret_2025_p08_peringatan_dini_curah_hujan_tinggi"
@@ -4260,7 +3808,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4278,8 +3825,6 @@
   },
   {
     "id": "ret_suc_bmkg_052",
-    "category": "retrieval_success",
-    "query": "Apakah ada peringatan curah hujan tinggi Dasarian III Februari 2025?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2025_dasarian_iii_februari_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4287,7 +3832,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4305,8 +3849,6 @@
   },
   {
     "id": "ret_suc_bmkg_053",
-    "category": "retrieval_success",
-    "query": "Peringatan dini curah hujan tinggi Dasarian III Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_mei_2025_dasarian_iii_mei_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4314,7 +3856,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4332,8 +3873,6 @@
   },
   {
     "id": "ret_suc_bmkg_054",
-    "category": "retrieval_success",
-    "query": "Peringatan dini curah hujan Dasarian I November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_november_2025_dasarian_i_november_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4341,7 +3880,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4359,8 +3897,6 @@
   },
   {
     "id": "ret_suc_bmkg_055",
-    "category": "retrieval_success",
-    "query": "Prakiraan curah hujan tinggi Dasarian I Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_agustus_2025_dasarian_i_agustus_2025_p07_peringatan_dini_curah_hujan_tinggi"
@@ -4368,7 +3904,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4386,8 +3921,6 @@
   },
   {
     "id": "ret_suc_bmkg_056",
-    "category": "retrieval_success",
-    "query": "Prediksi deterministik curah hujan Dasarian II Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_agustus_2025_dasarian_ii_agustus_2025_p22_prediksi_peluang_curah_hujan_rendah_bulanan"
@@ -4395,7 +3928,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4413,8 +3945,6 @@
   },
   {
     "id": "ret_suc_bmkg_057",
-    "category": "retrieval_success",
-    "query": "Prediksi curah hujan bulanan Dasarian III Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_juli_2025_dasarian_iii_juli_2025_p18_prediksi_deterministik_curah_hujan_bulanan"
@@ -4422,7 +3952,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4440,8 +3969,6 @@
   },
   {
     "id": "ret_suc_bmkg_058",
-    "category": "retrieval_success",
-    "query": "Prediksi curah hujan Dasarian II Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2026_dasarian_ii_februari_2026_p28_prediksi_curah_hujan_dasarian_part2"
@@ -4449,7 +3976,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4467,8 +3993,6 @@
   },
   {
     "id": "ret_suc_bmkg_059",
-    "category": "retrieval_success",
-    "query": "Prakiraan curah hujan Dasarian I April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_april_2025_dasarian_i_april_2025_p27_prediksi_curah_hujan_dasarian_part1"
@@ -4476,7 +4000,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4494,8 +4017,6 @@
   },
   {
     "id": "ret_suc_bmkg_060",
-    "category": "retrieval_success",
-    "query": "Prediksi deterministik curah hujan Dasarian III Desember 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_desember_2025_dasarian_iii_desember_2025_p18_prediksi_deterministik_curah_hujan_bulanan"
@@ -4503,7 +4024,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4521,8 +4041,6 @@
   },
   {
     "id": "ret_suc_bmkg_061",
-    "category": "retrieval_success",
-    "query": "Prediksi curah hujan bulanan Dasarian II Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2026_dasarian_ii_februari_2026_p22_prediksi_peluang_curah_hujan_rendah_bulanan"
@@ -4530,7 +4048,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4548,8 +4065,6 @@
   },
   {
     "id": "ret_suc_bmkg_062",
-    "category": "retrieval_success",
-    "query": "Prediksi curah hujan Dasarian II Januari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_januari_2026_dasarian_ii_januari_2026_p28_prediksi_curah_hujan_dasarian_part2"
@@ -4557,7 +4072,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4575,8 +4089,6 @@
   },
   {
     "id": "ret_suc_bmkg_063",
-    "category": "retrieval_success",
-    "query": "Prakiraan curah hujan Dasarian I Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_juli_2025_dasarian_i_juli_2025_p27_prediksi_curah_hujan_dasarian"
@@ -4584,7 +4096,6 @@
     "relevant_topics": [
       "Curah Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4602,8 +4113,6 @@
   },
   {
     "id": "ret_suc_bmkg_064",
-    "category": "retrieval_success",
-    "query": "Prediksi deterministik sifat hujan Dasarian III Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_agustus_2025_dasarian_iii_agustus_2025_p20_prediksi_deterministik_sifat_hujan_persentil_bulanan_2025_2026"
@@ -4611,7 +4120,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4629,8 +4137,6 @@
   },
   {
     "id": "ret_suc_bmkg_065",
-    "category": "retrieval_success",
-    "query": "Sifat hujan Dasarian III April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_april_2025_dasarian_iii_april_2025_p19_prediksi_deterministik_sifat_hujan_bulanan"
@@ -4638,7 +4144,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4656,8 +4161,6 @@
   },
   {
     "id": "ret_suc_bmkg_066",
-    "category": "retrieval_success",
-    "query": "Prediksi sifat hujan Dasarian I November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_november_2025_dasarian_i_november_2025_p19_prediksi_deterministik_sifat_hujan_bulanan"
@@ -4665,7 +4168,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4683,8 +4185,6 @@
   },
   {
     "id": "ret_suc_bmkg_067",
-    "category": "retrieval_success",
-    "query": "Analisis sifat hujan Dasarian II Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_juli_2025_dasarian_ii_juli_2025_p19_prediksi_deterministik_sifat_hujan_bulanan"
@@ -4692,7 +4192,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4710,8 +4209,6 @@
   },
   {
     "id": "ret_suc_bmkg_068",
-    "category": "retrieval_success",
-    "query": "Prediksi deterministik sifat hujan Dasarian III Oktober 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_oktober_2025_dasarian_iii_oktober_2025_p20_prediksi_deterministik_sifat_hujan_persentil_bulanan_2025"
@@ -4719,7 +4216,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4737,8 +4233,6 @@
   },
   {
     "id": "ret_suc_bmkg_069",
-    "category": "retrieval_success",
-    "query": "Sifat hujan Dasarian I Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_agustus_2025_dasarian_i_agustus_2025_p20_prediksi_deterministik_sifat_hujan_persentil_bulanan_2025_2026"
@@ -4746,7 +4240,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4764,8 +4257,6 @@
   },
   {
     "id": "ret_suc_bmkg_070",
-    "category": "retrieval_success",
-    "query": "Prediksi sifat hujan Dasarian III November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_november_2025_dasarian_iii_november_2025_p20_prediksi_deterministik_sifat_hujan_persentil_bulanan_2025"
@@ -4773,7 +4264,6 @@
     "relevant_topics": [
       "Sifat Hujan"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4791,8 +4281,6 @@
   },
   {
     "id": "ret_suc_bmkg_071",
-    "category": "retrieval_success",
-    "query": "Monitoring hari tanpa hujan Dasarian I Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2025_dasarian_i_maret_2025_p07_monitoring_hari_tanpa_hujan"
@@ -4800,7 +4288,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4818,8 +4305,6 @@
   },
   {
     "id": "ret_suc_bmkg_072",
-    "category": "retrieval_success",
-    "query": "HTH Dasarian III Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_juni_2025_dasarian_iii_juni_2025_p06_monitoring_hari_tanpa_hujan"
@@ -4827,7 +4312,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4845,8 +4329,6 @@
   },
   {
     "id": "ret_suc_bmkg_073",
-    "category": "retrieval_success",
-    "query": "Berapa hari tanpa hujan pada Dasarian II Februari 2026?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2026_dasarian_ii_februari_2026_p06_monitoring_hari_tanpa_hujan"
@@ -4854,7 +4336,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4872,8 +4353,6 @@
   },
   {
     "id": "ret_suc_bmkg_074",
-    "category": "retrieval_success",
-    "query": "Monitoring HTH Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p06_monitoring_hari_tanpa_hujan"
@@ -4881,7 +4360,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4899,8 +4377,6 @@
   },
   {
     "id": "ret_suc_bmkg_075",
-    "category": "retrieval_success",
-    "query": "Analisis hari tanpa hujan Dasarian II Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2025_dasarian_ii_februari_2025_p06_monitoring_hari_tanpa_hujan"
@@ -4908,7 +4384,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4926,8 +4401,6 @@
   },
   {
     "id": "ret_suc_bmkg_076",
-    "category": "retrieval_success",
-    "query": "Monitoring hari tanpa hujan Dasarian II Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_juli_2025_dasarian_ii_juli_2025_p06_monitoring_hari_tanpa_hujan"
@@ -4935,7 +4408,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4953,8 +4425,6 @@
   },
   {
     "id": "ret_suc_bmkg_077",
-    "category": "retrieval_success",
-    "query": "HTH Dasarian I Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_agustus_2025_dasarian_i_agustus_2025_p06_monitoring_hari_tanpa_hujan"
@@ -4962,7 +4432,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -4980,8 +4449,6 @@
   },
   {
     "id": "ret_suc_bmkg_078",
-    "category": "retrieval_success",
-    "query": "Berapa hari tanpa hujan pada Dasarian III Maret 2026?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2026_dasarian_iii_maret_2026_p06_monitoring_hari_tanpa_hujan"
@@ -4989,7 +4456,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5007,8 +4473,6 @@
   },
   {
     "id": "ret_suc_bmkg_079",
-    "category": "retrieval_success",
-    "query": "Monitoring HTH Dasarian III Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2025_dasarian_iii_februari_2025_p06_monitoring_hari_tanpa_hujan"
@@ -5016,7 +4480,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5034,8 +4497,6 @@
   },
   {
     "id": "ret_suc_bmkg_080",
-    "category": "retrieval_success",
-    "query": "Analisis hari tanpa hujan Dasarian I Juni 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_juni_2025_dasarian_i_juni_2025_p06_monitoring_hari_tanpa_hujan"
@@ -5043,7 +4504,6 @@
     "relevant_topics": [
       "HTH"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5061,8 +4521,6 @@
   },
   {
     "id": "ret_suc_bmkg_081",
-    "category": "retrieval_success",
-    "query": "Peringatan dini kekeringan meteorologis Dasarian I Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_februari_2026_dasarian_i_februari_2026_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5070,7 +4528,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5088,8 +4545,6 @@
   },
   {
     "id": "ret_suc_bmkg_082",
-    "category": "retrieval_success",
-    "query": "Kekeringan meteorologis Dasarian II Juli 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_juli_2025_dasarian_ii_juli_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5097,7 +4552,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5115,8 +4569,6 @@
   },
   {
     "id": "ret_suc_bmkg_083",
-    "category": "retrieval_success",
-    "query": "Apakah ada kekeringan pada Dasarian III Februari 2026?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2026_dasarian_iii_februari_2026_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5124,7 +4576,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5142,8 +4593,6 @@
   },
   {
     "id": "ret_suc_bmkg_084",
-    "category": "retrieval_success",
-    "query": "Status kekeringan Dasarian II Oktober 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_oktober_2025_dasarian_ii_oktober_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5151,7 +4600,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5169,8 +4617,6 @@
   },
   {
     "id": "ret_suc_bmkg_085",
-    "category": "retrieval_success",
-    "query": "Peringatan kekeringan Dasarian I Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_maret_2025_dasarian_i_maret_2025_p09_peringatan_dini_kekeringan_meteorologis"
@@ -5178,7 +4624,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5196,8 +4641,6 @@
   },
   {
     "id": "ret_suc_bmkg_086",
-    "category": "retrieval_success",
-    "query": "Peringatan dini kekeringan meteorologis Dasarian I Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_februari_2025_dasarian_i_februari_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5205,7 +4648,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5223,8 +4665,6 @@
   },
   {
     "id": "ret_suc_bmkg_087",
-    "category": "retrieval_success",
-    "query": "Kekeringan meteorologis Dasarian II Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2025_dasarian_ii_februari_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5232,7 +4672,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5250,8 +4689,6 @@
   },
   {
     "id": "ret_suc_bmkg_088",
-    "category": "retrieval_success",
-    "query": "Apakah ada kekeringan pada Dasarian III Maret 2025?",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5259,7 +4696,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5277,8 +4713,6 @@
   },
   {
     "id": "ret_suc_bmkg_089",
-    "category": "retrieval_success",
-    "query": "Status kekeringan Dasarian III Maret 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_maret_2025_dasarian_iii_maret_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5286,7 +4720,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5304,8 +4737,6 @@
   },
   {
     "id": "ret_suc_bmkg_090",
-    "category": "retrieval_success",
-    "query": "Peringatan kekeringan Dasarian II April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_april_2025_dasarian_ii_april_2025_p08_peringatan_dini_kekeringan_meteorologis"
@@ -5313,7 +4744,6 @@
     "relevant_topics": [
       "Kekeringan Meteorologis"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5331,8 +4761,6 @@
   },
   {
     "id": "ret_suc_bmkg_091",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah yang masuk musim Dasarian III Mei 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_mei_2025_dasarian_iii_mei_2025_p24_prediksi_wilayah_yang_masuk_musim"
@@ -5340,7 +4768,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5358,8 +4785,6 @@
   },
   {
     "id": "ret_suc_bmkg_092",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah yang masuk musim Dasarian I Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_februari_2025_dasarian_i_februari_2025_p24_prediksi_wilayah_yang_masuk_musim"
@@ -5367,7 +4792,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5385,8 +4809,6 @@
   },
   {
     "id": "ret_suc_bmkg_093",
-    "category": "retrieval_success",
-    "query": "Prakiraan musim Dasarian III Februari 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_februari_2025_dasarian_iii_februari_2025_p24_prediksi_wilayah_yang_masuk_musim"
@@ -5394,7 +4816,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5412,8 +4833,6 @@
   },
   {
     "id": "ret_suc_bmkg_094",
-    "category": "retrieval_success",
-    "query": "Prediksi musim hujan Dasarian II November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_november_2025_dasarian_ii_november_2025_p25_prediksi_wilayah_yang_masuk_musim"
@@ -5421,7 +4840,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5439,8 +4857,6 @@
   },
   {
     "id": "ret_suc_bmkg_095",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah masuk musim Dasarian I April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_april_2025_dasarian_i_april_2025_p24_prediksi_wilayah_yang_masuk_musim"
@@ -5448,7 +4864,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5466,8 +4881,6 @@
   },
   {
     "id": "ret_suc_bmkg_096",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah yang masuk musim Dasarian II Oktober 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_oktober_2025_dasarian_ii_oktober_2025_p25_prediksi_wilayah_yang_masuk_musim"
@@ -5475,7 +4888,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5493,8 +4905,6 @@
   },
   {
     "id": "ret_suc_bmkg_097",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah yang masuk musim Dasarian II Februari 2026",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_ii_februari_2026_dasarian_ii_februari_2026_p25_prediksi_wilayah_yang_masuk_musim"
@@ -5502,7 +4912,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5520,8 +4929,6 @@
   },
   {
     "id": "ret_suc_bmkg_098",
-    "category": "retrieval_success",
-    "query": "Prakiraan musim Dasarian I Agustus 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_i_agustus_2025_dasarian_i_agustus_2025_p25_prediksi_wilayah_yang_masuk_musim"
@@ -5529,7 +4936,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5547,8 +4953,6 @@
   },
   {
     "id": "ret_suc_bmkg_099",
-    "category": "retrieval_success",
-    "query": "Prediksi musim Dasarian III April 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_april_2025_dasarian_iii_april_2025_p24_prediksi_wilayah_yang_masuk_musim"
@@ -5556,7 +4960,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5574,8 +4977,6 @@
   },
   {
     "id": "ret_suc_bmkg_100",
-    "category": "retrieval_success",
-    "query": "Prediksi wilayah yang masuk musim Dasarian III November 2025",
     "expected_source_type": "bmkg_pdf",
     "relevant_chunk_ids": [
       "analisis_dinamika_atmosfer_dasarian_iii_november_2025_dasarian_iii_november_2025_p25_prediksi_wilayah_yang_masuk_musim"
@@ -5583,7 +4984,6 @@
     "relevant_topics": [
       "IOD"
     ],
-    "difficulty": "medium",
     "relevant_metadata": [
       {
         "source_type": "bmkg_pdf",
@@ -5601,1101 +5001,801 @@
   },
   {
     "id": "web_search_001",
-    "category": "fallback",
-    "query": "Berita terbaru tentang El Nino hari ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi dan berita terbaru mengenai fenomena El Nino"
   },
   {
     "id": "web_search_002",
-    "category": "fallback",
-    "query": "Update kebijakan iklim di sidang COP PBB terakhir",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Perkembangan kebijakan iklim terbaru dalam sidang COP PBB"
   },
   {
     "id": "web_search_003",
-    "category": "fallback",
-    "query": "Berita banjir besar yang baru saja terjadi di luar negeri",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai banjir besar yang terjadi di luar negeri"
   },
   {
     "id": "web_search_004",
-    "category": "fallback",
-    "query": "Status pemanasan global berdasarkan laporan IPCC paling baru",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi status pemanasan global berdasarkan laporan IPCC terbaru"
   },
   {
     "id": "web_search_005",
-    "category": "fallback",
-    "query": "Apa penyebab cuaca ekstrem di Amerika Utara minggu lalu?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai penyebab cuaca ekstrem di Amerika Utara"
   },
   {
     "id": "web_search_006",
-    "category": "fallback",
-    "query": "Berita badai tropis terbaru di Filipina",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai badai tropis di Filipina"
   },
   {
     "id": "web_search_007",
-    "category": "fallback",
-    "query": "Update terkini status lapisan ozon dari NASA",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan terkini mengenai status lapisan ozon dari NASA"
   },
   {
     "id": "web_search_008",
-    "category": "fallback",
-    "query": "Penemuan riset terbaru tentang arus laut global",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan riset terbaru mengenai arus laut global"
   },
   {
     "id": "web_search_009",
-    "category": "fallback",
-    "query": "Kebijakan pemerintah Indonesia terbaru soal karbon",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi kebijakan pemerintah Indonesia terbaru mengenai karbon"
   },
   {
     "id": "web_search_010",
-    "category": "fallback",
-    "query": "Dampak badai matahari terbaru terhadap cuaca bumi",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai dampak badai matahari terbaru terhadap cuaca bumi"
   },
   {
     "id": "web_search_011",
-    "category": "fallback",
-    "query": "Apa dampak ENSO terhadap curah hujan di benua Australia?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai dampak ENSO terhadap curah hujan di benua Australia"
   },
   {
     "id": "web_search_012",
-    "category": "fallback",
-    "query": "Bagaimana musim dingin di Eropa tahun ini?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai kondisi musim dingin di Eropa tahun ini"
   },
   {
     "id": "web_search_013",
-    "category": "fallback",
-    "query": "Cuaca di kutub utara saat ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai kondisi cuaca di kutub utara"
   },
   {
     "id": "web_search_014",
-    "category": "fallback",
-    "query": "Berita terbaru gangguan polar vortex yang memicu gelombang dingin di Amerika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Berita dan informasi terkini mengenai gangguan polar vortex serta dampak gelombang dingin di Amerika"
   },
   {
     "id": "web_search_015",
-    "category": "fallback",
-    "query": "Berapa rata-rata curah hujan di gurun Sahara?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Data mengenai rata-rata curah hujan di gurun Sahara"
   },
   {
     "id": "web_search_016",
-    "category": "fallback",
-    "query": "Iklim di negara Jepang secara umum",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai karakteristik iklim di Jepang secara umum"
   },
   {
     "id": "web_search_017",
-    "category": "fallback",
-    "query": "Perbedaan iklim tropis Indonesia dengan iklim subtropis",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai perbedaan iklim tropis Indonesia dengan iklim subtropis"
   },
   {
     "id": "web_search_018",
-    "category": "fallback",
-    "query": "Suhu rata-rata di Antartika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai suhu rata-rata di Antartika"
   },
   {
     "id": "web_search_019",
-    "category": "fallback",
-    "query": "Apa itu siklon tropis yang sering terjadi di Atlantik?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai siklon tropis yang sering terjadi di Atlantik"
   },
   {
     "id": "web_search_020",
-    "category": "fallback",
-    "query": "Musim kemarau di Afrika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai kondisi musim kemarau di Afrika"
   },
   {
     "id": "web_search_021",
-    "category": "fallback",
-    "query": "Analisis iklim global bulan Juni 2026 menurut WMO",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Analisis iklim global bulan Juni 2026 berdasarkan laporan WMO"
   },
   {
     "id": "web_search_022",
-    "category": "fallback",
-    "query": "Suhu pemecah rekor terbaru di tahun 2026",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai suhu pemecah rekor terbaru di tahun 2026"
   },
   {
     "id": "web_search_023",
-    "category": "fallback",
-    "query": "Laporan cuaca global mingguan dari NOAA",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi laporan cuaca global mingguan dari NOAA"
   },
   {
     "id": "web_search_024",
-    "category": "fallback",
-    "query": "Prakiraan badai musim gugur 2026 di Jepang",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi dan prakiraan badai musim gugur 2026 di Jepang"
   },
   {
     "id": "web_search_025",
-    "category": "fallback",
-    "query": "Data real-time pencairan es di Greenland hari ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi real-time mengenai pencairan es di Greenland"
   },
   {
     "id": "web_search_026",
-    "category": "fallback",
-    "query": "Analisa curah hujan ekstrem terbaru dari lembaga internasional",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Analisis curah hujan ekstrem terbaru dari lembaga internasional"
   },
   {
     "id": "web_search_027",
-    "category": "fallback",
-    "query": "Perkembangan fenomena cuaca El Nino pertengahan 2026 secara global",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan fenomena El Nino pertengahan 2026 secara global"
   },
   {
     "id": "web_search_028",
-    "category": "fallback",
-    "query": "Berita iklim dari The Guardian minggu ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi iklim terbaru dari The Guardian"
   },
   {
     "id": "web_search_029",
-    "category": "fallback",
-    "query": "Ringkasan jurnal meteorologi Nature terbaru",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi dari jurnal meteorologi Nature terbaru"
   },
   {
     "id": "web_search_030",
-    "category": "fallback",
-    "query": "Konferensi iklim yang sedang berlangsung saat ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai konferensi iklim yang sedang berlangsung"
   },
   {
     "id": "web_search_031",
-    "category": "fallback",
-    "query": "Berapa suhu tertinggi yang pernah tercatat di dunia?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Data mengenai suhu tertinggi yang pernah tercatat di dunia"
   },
   {
     "id": "web_search_032",
-    "category": "fallback",
-    "query": "Apa itu efek rumah kaca menurut penelitian terbaru?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai efek rumah kaca berdasarkan penelitian terbaru"
   },
   {
     "id": "web_search_033",
-    "category": "fallback",
-    "query": "Bagaimana kondisi es di Kutub Selatan saat ini?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai kondisi es di Kutub Selatan"
   },
   {
     "id": "web_search_034",
-    "category": "fallback",
-    "query": "Berita terbaru tentang badai Harvey di Amerika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai badai Harvey di Amerika"
   },
   {
     "id": "web_search_035",
-    "category": "fallback",
-    "query": "Apakah ada hubungan antara La Nina dan musim hujan di Indonesia menurut riset internasional?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai hubungan antara La Nina dan musim hujan di Indonesia berdasarkan riset internasional"
   },
   {
     "id": "web_search_036",
-    "category": "fallback",
-    "query": "Update kondisi lapisan es Arktik bulan ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Kondisi terkini lapisan es Arktik bulan ini"
   },
   {
     "id": "web_search_037",
-    "category": "fallback",
-    "query": "Riset terbaru tentang hubungan ENSO dengan monsun India",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan riset terbaru mengenai hubungan ENSO dengan monsun India"
   },
   {
     "id": "web_search_038",
-    "category": "fallback",
-    "query": "Prakiraan musim hujan Australia 2026",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Prakiraan dan prediksi musim hujan Australia 2026"
   },
   {
     "id": "web_search_039",
-    "category": "fallback",
-    "query": "Apa prediksi NOAA tentang musim badai Atlantik 2026?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi NOAA mengenai musim badai Atlantik 2026"
   },
   {
     "id": "web_search_040",
-    "category": "fallback",
-    "query": "Bagaimana tren suhu global selama 50 tahun terakhir?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Analisis tren suhu global selama 50 tahun terakhir"
   },
   {
     "id": "web_search_041",
-    "category": "fallback",
-    "query": "Berita terbaru tentang gelombang panas di India",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai gelombang panas di India"
   },
   {
     "id": "web_search_042",
-    "category": "fallback",
-    "query": "Apakah ada korelasi antara deforestasi dan curah hujan lokal menurut studi terbaru?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai korelasi antara deforestasi dan curah hujan lokal berdasarkan studi terbaru"
   },
   {
     "id": "web_search_043",
-    "category": "fallback",
-    "query": "Kondisi iklim Mediterania tahun ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai kondisi iklim Mediterania tahun ini"
   },
   {
     "id": "web_search_044",
-    "category": "fallback",
-    "query": "Perbandingan intensitas El Nino 2023 dengan El Nino 1997",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Analisis perbandingan intensitas El Nino 2023 dengan El Nino 1997"
   },
   {
     "id": "web_search_045",
-    "category": "fallback",
-    "query": "Bagaimana dampak perubahan iklim terhadap terumbu karang Great Barrier Reef?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai dampak perubahan iklim terhadap terumbu karang Great Barrier Reef"
   },
   {
     "id": "web_search_046",
-    "category": "fallback",
-    "query": "Update terbaru tentang Perjanjian Paris tentang perubahan iklim",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru mengenai Perjanjian Paris tentang perubahan iklim"
   },
   {
     "id": "web_search_047",
-    "category": "fallback",
-    "query": "Berapa konsentrasi CO2 atmosfer saat ini menurut Mauna Loa Observatory?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Data konsentrasi CO2 atmosfer saat ini dari Mauna Loa Observatory"
   },
   {
     "id": "web_search_048",
-    "category": "fallback",
-    "query": "Prediksi kenaikan muka air laut global tahun 2050",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi dan proyeksi kenaikan muka air laut global tahun 2050"
   },
   {
     "id": "web_search_049",
-    "category": "fallback",
-    "query": "Berita terbaru tentang cuaca ekstrem di China",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai cuaca ekstrem di China"
   },
   {
     "id": "web_search_050",
-    "category": "fallback",
-    "query": "Apakah ada perkembangan teknologi prediksi cuaca AI terbaru?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru teknologi prediksi cuaca berbasis AI"
   },
   {
     "id": "web_search_051",
-    "category": "fallback",
-    "query": "Kondisi musim taifun di Pasifik Barat tahun ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai kondisi musim taifun di Pasifik Barat"
   },
   {
     "id": "web_search_052",
-    "category": "fallback",
-    "query": "Update riset tentang pengaruh aerosol terhadap iklim",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan riset terbaru mengenai pengaruh aerosol terhadap iklim"
   },
   {
     "id": "web_search_053",
-    "category": "fallback",
-    "query": "Berita kebakaran hutan terbesar di dunia tahun 2026",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai kebakaran hutan terbesar di dunia tahun 2026"
   },
   {
     "id": "web_search_054",
-    "category": "fallback",
-    "query": "Bagaimana pola curah hujan di Amazon berubah akibat pemanasan global?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai perubahan pola curah hujan di Amazon akibat pemanasan global"
   },
   {
     "id": "web_search_055",
-    "category": "fallback",
-    "query": "Prediksi WMO tentang suhu global rata-rata tahun depan",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi WMO mengenai suhu global rata-rata tahun depan"
   },
   {
     "id": "web_search_056",
-    "category": "fallback",
-    "query": "Fenomena cuaca unik yang terjadi minggu ini di seluruh dunia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai fenomena cuaca unik yang terjadi minggu ini di seluruh dunia"
   },
   {
     "id": "web_search_057",
-    "category": "fallback",
-    "query": "Status terkini Protokol Montreal tentang ozon",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai status Protokol Montreal tentang ozon"
   },
   {
     "id": "web_search_058",
-    "category": "fallback",
-    "query": "Apa temuan baru tentang jet stream dan perubahan iklim?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai temuan baru tentang jet stream dan perubahan iklim"
   },
   {
     "id": "web_search_059",
-    "category": "fallback",
-    "query": "Kondisi banjir terkini di Bangladesh",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai kondisi banjir di Bangladesh"
   },
   {
     "id": "web_search_060",
-    "category": "fallback",
-    "query": "Bagaimana krisis air di wilayah Sahel Afrika saat ini?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai krisis air di wilayah Sahel Afrika saat ini"
   },
   {
     "id": "web_search_061",
-    "category": "fallback",
-    "query": "Tren jumlah siklon tropis global dalam satu dekade terakhir",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Analisis tren jumlah siklon tropis global dalam satu dekade terakhir"
   },
   {
     "id": "web_search_062",
-    "category": "fallback",
-    "query": "Apakah ada terobosan baru dalam geoengineering untuk mengatasi pemanasan global?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru dalam geoengineering untuk mengatasi pemanasan global"
   },
   {
     "id": "web_search_063",
-    "category": "fallback",
-    "query": "Dampak perubahan iklim terhadap produksi pangan global menurut FAO",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai dampak perubahan iklim terhadap produksi pangan global menurut FAO"
   },
   {
     "id": "web_search_064",
-    "category": "fallback",
-    "query": "Apa prediksi jangka panjang IPCC tentang kenaikan suhu bumi?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi jangka panjang IPCC mengenai kenaikan suhu bumi"
   },
   {
     "id": "web_search_065",
-    "category": "fallback",
-    "query": "Berita terbaru tentang pencemaran laut akibat tumpahan minyak",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai pencemaran laut akibat tumpahan minyak"
   },
   {
     "id": "web_search_066",
-    "category": "fallback",
-    "query": "Update kondisi kekeringan di California saat ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Kondisi terkini kekeringan di California"
   },
   {
     "id": "web_search_067",
-    "category": "fallback",
-    "query": "Riset terbaru tentang awan dan efeknya terhadap iklim",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan riset terbaru mengenai awan dan efeknya terhadap iklim"
   },
   {
     "id": "web_search_068",
-    "category": "fallback",
-    "query": "Perbandingan model iklim CMIP5 dan CMIP6",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Analisis perbandingan model iklim CMIP5 dan CMIP6"
   },
   {
     "id": "web_search_069",
-    "category": "fallback",
-    "query": "Berapa luas es laut Arktik bulan ini dibanding rata-rata?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Data luas es laut Arktik bulan ini dibandingkan dengan rata-rata"
   },
   {
     "id": "web_search_070",
-    "category": "fallback",
-    "query": "Apa dampak urbanisasi terhadap iklim mikro kota?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai dampak urbanisasi terhadap iklim mikro kota"
   },
   {
     "id": "web_search_071",
-    "category": "fallback",
-    "query": "Bagaimana dampak perubahan iklim terhadap migrasi burung di Asia Tenggara?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai dampak perubahan iklim terhadap migrasi burung di Asia Tenggara"
   },
   {
     "id": "web_search_072",
-    "category": "fallback",
-    "query": "Perkembangan terbaru energi terbarukan untuk mitigasi perubahan iklim",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru energi terbarukan untuk mitigasi perubahan iklim"
   },
   {
     "id": "web_search_073",
-    "category": "fallback",
-    "query": "Sejarah El Nino terkuat yang pernah tercatat",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi historis mengenai El Nino terkuat yang pernah tercatat"
   },
   {
     "id": "web_search_074",
-    "category": "fallback",
-    "query": "Apa hubungan antara suhu laut dan intensitas hujan menurut penelitian terbaru?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai hubungan antara suhu laut dan intensitas hujan berdasarkan penelitian terbaru"
   },
   {
     "id": "web_search_075",
-    "category": "fallback",
-    "query": "Kebijakan negara-negara G20 dalam mengurangi emisi gas rumah kaca",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi kebijakan negara-negara G20 dalam mengurangi emisi gas rumah kaca"
   },
   {
     "id": "web_search_076",
-    "category": "fallback",
-    "query": "Dampak perubahan iklim terhadap ekosistem mangrove di Indonesia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai dampak perubahan iklim terhadap ekosistem mangrove di Indonesia"
   },
   {
     "id": "web_search_077",
-    "category": "fallback",
-    "query": "Berita dampak atmospheric river terhadap cuaca di pesisir Pasifik baru-baru ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi dan berita terbaru mengenai dampak atmospheric river terhadap cuaca di pesisir Pasifik"
   },
   {
     "id": "web_search_078",
-    "category": "fallback",
-    "query": "Bagaimana teknologi satelit cuaca terbaru bekerja?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai cara kerja teknologi satelit cuaca terbaru"
   },
   {
     "id": "web_search_079",
-    "category": "fallback",
-    "query": "Apa itu Madden-Julian Oscillation dan bagaimana pengaruhnya?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai Madden-Julian Oscillation dan pengaruhnya terhadap cuaca"
   },
   {
     "id": "web_search_080",
-    "category": "fallback",
-    "query": "Kondisi terkini pencemaran udara di kota-kota besar Asia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai pencemaran udara di kota-kota besar Asia"
   },
   {
     "id": "web_search_081",
-    "category": "fallback",
-    "query": "Bagaimana hujan asam terbentuk dan apa dampaknya?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai proses terbentuknya hujan asam dan dampaknya"
   },
   {
     "id": "web_search_082",
-    "category": "fallback",
-    "query": "Apa itu atmospheric blocking dan bagaimana menyebabkan gelombang panas?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai atmospheric blocking dan mekanismenya dalam menyebabkan gelombang panas"
   },
   {
     "id": "web_search_083",
-    "category": "fallback",
-    "query": "Perbandingan akurasi model prakiraan cuaca ECMWF vs GFS",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Analisis perbandingan akurasi model prakiraan cuaca ECMWF dan GFS"
   },
   {
     "id": "web_search_084",
-    "category": "fallback",
-    "query": "Dampak mencairnya gletser Himalaya terhadap suplai air Asia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai dampak mencairnya gletser Himalaya terhadap suplai air di Asia"
   },
   {
     "id": "web_search_085",
-    "category": "fallback",
-    "query": "Bagaimana awan mammatus terbentuk?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "easy",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai proses terbentuknya awan mammatus"
   },
   {
     "id": "web_search_086",
-    "category": "fallback",
-    "query": "Prediksi tren iklim global untuk dekade 2030-2040",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Prediksi dan proyeksi tren iklim global untuk dekade 2030-2040"
   },
   {
     "id": "web_search_087",
-    "category": "fallback",
-    "query": "Apakah ada korelasi antara aktivitas matahari dan iklim bumi?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai korelasi antara aktivitas matahari dan iklim bumi"
   },
   {
     "id": "web_search_088",
-    "category": "fallback",
-    "query": "Berita terbaru tentang proyek penghijauan besar di dunia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terbaru mengenai proyek penghijauan besar di dunia"
   },
   {
     "id": "web_search_089",
-    "category": "fallback",
-    "query": "Berita terbaru heat dome yang memicu gelombang panas di Amerika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Berita dan informasi terkini mengenai fenomena heat dome dan gelombang panas di Amerika"
   },
   {
     "id": "web_search_090",
-    "category": "fallback",
-    "query": "Perkembangan terbaru teknologi desalinasi air laut",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru teknologi desalinasi air laut"
   },
   {
     "id": "web_search_091",
-    "category": "fallback",
-    "query": "Kondisi danau-danau besar dunia yang mengering akibat perubahan iklim",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai kondisi danau-danau besar dunia yang mengering akibat perubahan iklim"
   },
   {
     "id": "web_search_092",
-    "category": "fallback",
-    "query": "Apakah ada hubungan ENSO dengan wabah penyakit tropis?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai hubungan ENSO dengan wabah penyakit tropis"
   },
   {
     "id": "web_search_093",
-    "category": "fallback",
-    "query": "Perkembangan carbon capture technology terbaru",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan terbaru mengenai teknologi carbon capture"
   },
   {
     "id": "web_search_094",
-    "category": "fallback",
-    "query": "Bagaimana perubahan iklim mempengaruhi pola angin global?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai pengaruh perubahan iklim terhadap pola angin global"
   },
   {
     "id": "web_search_095",
-    "category": "fallback",
-    "query": "Status terkini adaptasi iklim di negara pulau kecil Pasifik",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi terkini mengenai adaptasi iklim di negara pulau kecil Pasifik"
   },
   {
     "id": "web_search_096",
-    "category": "fallback",
-    "query": "Riset terbaru tentang peran fitoplankton dalam siklus karbon laut",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Perkembangan riset terbaru mengenai peran fitoplankton dalam siklus karbon laut"
   },
   {
     "id": "web_search_097",
-    "category": "fallback",
-    "query": "Bagaimana El Nino mempengaruhi harga pangan global?",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Penjelasan mengenai pengaruh El Nino terhadap harga pangan global"
   },
   {
     "id": "web_search_098",
-    "category": "fallback",
-    "query": "Berita insiden penerbangan akibat microburst baru-baru ini",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Berita dan informasi terkini mengenai insiden penerbangan yang disebabkan oleh microburst"
   },
   {
     "id": "web_search_099",
-    "category": "fallback",
-    "query": "Laporan terbaru tentang kenaikan frekuensi tornado di Amerika",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "medium",
     "relevant_metadata": [],
     "instruction": "Informasi dari laporan terbaru mengenai kenaikan frekuensi tornado di Amerika"
   },
   {
     "id": "web_search_100",
-    "category": "fallback",
-    "query": "Fenomena derecho yang baru terjadi di belahan dunia",
     "expected_source_type": "web_search",
     "relevant_chunk_ids": [],
     "relevant_topics": [],
-    "difficulty": "hard",
     "relevant_metadata": [],
     "instruction": "Informasi mengenai fenomena derecho yang baru terjadi di belahan dunia"
   }
